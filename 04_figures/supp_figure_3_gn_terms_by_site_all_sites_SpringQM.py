@@ -39,7 +39,7 @@ else:
     raise FileNotFoundError(f'No APSIM data file found:\n  {DATA_PATH_FULL}\n  {DATA_PATH_LIMITED}')
 
 CULTIVAR = cfg.EXAMPLE_CULTIVAR
-FILE_BASE = f'supp_figure_2_gn_terms_by_site_all_sites_{CULTIVAR}'
+FILE_BASE = f'supp_figure_3_gn_terms_by_site_all_sites_{CULTIVAR}'
 
 # Every variable is summarised and tested; drawn back to front in this order
 PLOT_VARS = [

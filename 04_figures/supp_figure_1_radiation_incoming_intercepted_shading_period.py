@@ -72,7 +72,7 @@ CONTROL_DAILY_FILE = (Path(cfg.ANALYSIS_DATA_FILES_IN_SCRIPTS_DIR)
                       / f'control_daily_shading_period_variables_{CULTIVAR}.parquet')
 SAVE_CONTROL_DAILY = True      # False = never overwrite CONTROL_DAILY_FILE
 
-FILE_BASE = f'figure_test_shading_period_rue_radiation_growth_{CULTIVAR}'
+FILE_BASE = f'supp_figure_1_shading_period_rue_radiation_growth_{CULTIVAR}'
 
 # Variables: name -> settings (drawn in this order: first = bottom, last = on top)
 #   raw:  daily column in the raw files (after upper-casing and '.' -> '_')

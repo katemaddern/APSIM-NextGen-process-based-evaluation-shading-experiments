@@ -59,7 +59,7 @@ FISCHER_GRAIN_FILE = 'fischer_grain_number_data.csv'             # digitised gra
 FISCHER_ANTHESIS_DAS = 86      # days after sowing to 50% anthesis (Fischer 1975, p. 610)
 FISCHER_LABEL = 'Expt 74A'
 
-FILE_BASE = 'supp_figure_1_simulated_vs_expt74_regressions'
+FILE_BASE = 'supp_figure_2_simulated_vs_expt74_regressions'
 SAVE_TABLE = False             # True = also save the matched points and regression results (CSV)
 
 INCLUDE_ALL_SITES = True       # True = add an 'All sites' panel after the site panels
